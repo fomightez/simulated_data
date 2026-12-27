@@ -18,6 +18,10 @@ Subfolders found here concern:
 Related efforts by others
 -------------------------
 
+- [sample of files used in bioinformatics](https://github.com/DNALinux/biosamples) - A reference collection of real sample files for every bioinformatics file format — one folder per format inside [`formats/`](formats/), with different kinds/variants of that format inside. It is part of the [DNALinux](https://dnalinux.com/) project.  Use it as a test corpus for parsers, scripts and pipelines: **every file is a real file pulled from real tools, public repos and public data repositories** (sources listed under each folder below).
+
+Use it as a test corpus for parsers, scripts and pipelines: every file is a real file pulled from real tools, public repos and public data repositories (sources listed under each folder below)."
+
 - "select 5-10 Mb of neutral DNA sequences in the human genome": 
 https://twitter.com/cegAmorim/status/1646158398071754755  
 >"What is a good and easy way to select 5-10 Mb of neutral DNA sequences in the human genome? Would selecting random intergenic regions (say >10Kb away from genes) be enough? Has someone done something similar recently in a paper I could cite and use the same loci?"  
