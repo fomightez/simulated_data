@@ -1,5 +1,5 @@
 # simulated_data
-A repository for code that generates various simulated data.
+A repository for code that generates various simulated data. (additional keywords: fake, mock)     
 
 Subfolders found here concern:
 
